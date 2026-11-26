@@ -10,9 +10,12 @@ media_player:
     children:
       - media_player.atv
       - media_player.sony_tv_combined
+      - media_player.playstation_5
     active_child_template: >
       {% if state_attr("media_player.sony_bravia_tv", "source") in ['HDMI 2', 'Apple TV']  %}
         media_player.atv
+      {% elif state_attr("media_player.sony_bravia_tv", "source") in ['HDMI 4', 'PlayStation 5']  %}
+        media_player.playstation_5
       {% else %}
         media_player.sony_tv_combined
       {% endif %}

@@ -1235,75 +1235,6 @@
           entity_id: script.cam_snapshot_tmp
     enabled: true
   mode: single
-- id: '1788738472677'
-  alias: Air Purifier Aqi
-  description: ''
-  triggers:
-  - trigger: air_quality.pm25_crossed_threshold
-    target:
-      entity_id: sensor.zhimi_mb4_b008_pm25_density
-    options:
-      behavior: each
-      for:
-        hours: 0
-        minutes: 1
-        seconds: 0
-      threshold:
-        type: above
-        value:
-          active_choice: number
-          number: 50
-    id: level_above
-    alias: level obove 50
-  - trigger: air_quality.pm25_crossed_threshold
-    target:
-      entity_id: sensor.zhimi_mb4_b008_pm25_density
-    options:
-      behavior: each
-      for:
-        hours: 0
-        minutes: 5
-        seconds: 0
-      threshold:
-        type: below
-        value:
-          active_choice: number
-          number: 10
-    id: level_bellow
-    alias: level bellow 40
-  conditions: []
-  actions:
-  - choose:
-    - conditions:
-      - condition: trigger
-        id:
-        - level_above
-      - condition: not
-        conditions:
-        - condition: state
-          entity_id: fan.zhimi_mb4_b008_air_purifier
-          state:
-          - Favorite
-          attribute: preset_mode
-      sequence:
-      - action: fan.set_preset_mode
-        metadata: {}
-        data:
-          preset_mode: Favorite
-        target:
-          entity_id: fan.zhimi_mb4_b008_air_purifier
-    - conditions:
-      - condition: trigger
-        id:
-        - level_bellow
-      sequence:
-      - action: fan.set_preset_mode
-        metadata: {}
-        target:
-          entity_id: fan.zhimi_mb4_b008_air_purifier
-        data:
-          preset_mode: Auto
-  mode: restart
 - id: '1789166611122'
   alias: bedroom motion
   description: ''
@@ -1406,7 +1337,7 @@
         fair: 900
         poor: 1400
         very poor: 1900
-        extremly poor: 1900
+        extremely poor: 1900
       to_value: '{{targets[trigger.to_state.state | lower] }}'
   - action: number.set_value
     metadata: {}
@@ -1437,4 +1368,24 @@
     data:
       entity_id: media_player.sony_bravia_rest_api
       app_name: TizenTube
+  mode: single
+- id: '1795724964635'
+  alias: Baby Tracker – announce next feeding
+  description: Announces the next scheduled feeding time on the living room speaker
+    when triggered.
+  triggers:
+  - trigger: button.pressed
+    target:
+      entity_id: input_button.siri_next_feeding
+    options: {}
+  conditions: []
+  actions:
+  - action: music_assistant.play_announcement
+    metadata: {}
+    target:
+      entity_id: media_player.living_room
+    data:
+      message: '{{ states("sensor.nhat_minh_next_feeding_time") }}'
+      announce_volume: 50
+      tts_entity_id: tts.google_ai_tts
   mode: single
