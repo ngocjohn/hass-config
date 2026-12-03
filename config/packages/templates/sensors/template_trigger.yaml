@@ -21,6 +21,41 @@ template:
         attributes:
           forecast: "{{ daily['weather.prague'].forecast }}"
 
+  - trigger:
+      - platform: time_pattern
+        hours: /5
+      - platform: homeassistant
+        event: start
+
+    action:
+      - service: sql.query
+        data:
+          query: |-
+            SELECT
+                sm.entity_id,
+                COUNT(*) AS cnt
+            FROM states s
+            JOIN states_meta sm
+                ON s.metadata_id = sm.metadata_id
+            GROUP BY sm.entity_id
+            ORDER BY cnt DESC
+            LIMIT 40;
+        response_variable: query_result
+
+    sensor:
+      - name: Recorder entities to delete
+        unique_id: recorder_entities_to_delete
+        state: '{{ this.attributes.entity_ids | count }}'
+        attributes:
+          entity_ids: >
+            {% set ns = namespace(ids=[]) %}
+            {% for e in query_result.result %}
+              {% set eid = e.entity_id %}
+              {% if not (eid | regex_search('(?i)memory|cpu')) %}
+                {% set ns.ids = ns.ids + [eid] %}
+              {% endif %}
+            {% endfor %}
+            {{ ns.ids }}
   # - trigger:
   #     - platform: time_pattern
   #       hours: /1

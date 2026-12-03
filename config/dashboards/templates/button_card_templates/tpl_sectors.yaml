@@ -817,6 +817,8 @@ sensors:
   variables:
     state_on: >
       [[[ return ['on', 'Detected'].indexOf(!entity || entity.state) !== -1; ]]]
+    motion_count: >
+      [[[ return entity.attributes.motion_detected || []; ]]]
   styles:
     state:
       - color: >
@@ -825,26 +827,36 @@ sensors:
               ? 'rgb(139, 51, 51)'
               : 'rgba(255, 255, 255, 0.3)';
           ]]]
+  state_display: >
+    [[[
+      if (entity) {
+        let sen = variables.motion_count;
+          if (sen.length && sen.length > 1) {
+            return sen[0];
+          }
+        return entity.state;
+      }
+    ]]]
   name: >
     [[[
       if (variables.state_on) {
         let sen = entity.attributes.motion_detected.length;
           if (sen == '1') {
-            return entity.attributes.motion_detected;
+            return entity.attributes.motion_detected[0];
           } else {
             return sen === '0'
               ? 'Sensors'
               : sen + ' Sensors';
           }
       }
-      return 'Sensors';
+      return 'Motions';
     ]]]
 doors:
   template:
     - base
   variables:
     state_on: >
-      [[[ return ['open', 'unlocked'].indexOf.indexOf(!entity || entity.state) !== -1; ]]]
+      [[[ return ['open', 'unlocked'].indexOf(!entity || entity.state) !== -1; ]]]
   styles:
     state:
       - color: >
@@ -858,7 +870,7 @@ doors:
       if (variables.state_on) {
         let num = entity.attributes.doors_open.length;
           if (num == '1') {
-            return entity.attributes.doors_open;
+            return entity.attributes.doors_open[0];
         } else {
           return num === '0'
             ? 'Door'

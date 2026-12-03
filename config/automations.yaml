@@ -1389,3 +1389,46 @@
       announce_volume: 50
       tts_entity_id: tts.google_ai_tts
   mode: single
+- id: '1796170859664'
+  alias: Eve socket light control
+  description: Turns on the Eve socket at sunset and turns it off at midnight
+  triggers:
+  - trigger: sun.sunset
+    options:
+      offset:
+        days: 0
+        hours: 0
+        minutes: 0
+        seconds: 0
+    id: generated-K40o
+  - trigger: time
+    at: sensor.sun_next_midnight
+    id: turn_off
+  conditions: []
+  actions:
+  - choose:
+    - conditions:
+      - condition: trigger
+        id:
+        - generated-K40o
+      sequence:
+      - action: switch.turn_on
+        metadata: {}
+        target:
+          entity_id:
+          - switch.eve_socket
+          - switch.balcony_sonoff_plug
+        data: {}
+    - conditions:
+      - condition: trigger
+        id:
+        - turn_off
+      sequence:
+      - action: switch.turn_off
+        metadata: {}
+        target:
+          entity_id:
+          - switch.eve_socket
+          - switch.balcony_sonoff_plug
+        data: {}
+  mode: single

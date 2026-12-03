@@ -4,6 +4,10 @@
   "after_dependencies": [
     "hassio"
   ],
+  "categories": [
+    "hubs_protocols.wireless_protocols",
+    "computers_network.monitoring"
+  ],
   "codeowners": [
     "@tempus2016"
   ],
@@ -19,5 +23,5 @@
   "issue_tracker": "https://github.com/tempus2016/z2m-device-tracker/issues",
   "requirements": [],
   "single_config_entry": true,
-  "version": "2.5.0"
+  "version": "2.7.1"
 }

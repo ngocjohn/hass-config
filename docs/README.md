@@ -10,7 +10,7 @@ Hey there! Welcome to my little corner of the tech world! 👨‍💻
 
 This is where I store all the cool configurations for my Home Assistant system. Well, it's a mix of awesome codes and setups I discovered from the Home Assistant community. Seriously, those folks are wizards! 🧙‍♂️ As a bit of an internet newbie turned tech enthusiast, I stumbled upon the magic of IT, and this repository is my way of sharing the joy and knowledge I've gained along the way. Dive in, explore, and let the tech magic begin! ✨
 
-I frequently refresh my configuration files. My current Home Assistant version is <b>2026.11.3</b>. If you find something you like, don't forget to give my repository a ⭐️!
+I frequently refresh my configuration files. My current Home Assistant version is <b>2026.12.0</b>. If you find something you like, don't forget to give my repository a ⭐️!
 
 ## Some of my projects for Home Assistant
 
@@ -47,14 +47,14 @@ https://github.com/ngocjohn/hass-config/assets/96962827/acc1a4db-b92e-4ab1-ac9d-
       </thead>
       <tbody>
           <tr>
-              <td>50,004 </td>
-              <td>36</td>
-              <td>374</td>
-              <td>73</td>
-              <td>63</td>
+              <td>50,110 </td>
               <td>38</td>
-              <td>1848</td>
-              <td>308</td>
+              <td>379</td>
+              <td>72</td>
+              <td>63</td>
+              <td>37</td>
+              <td>1838</td>
+              <td>311</td>
               <td>28</td>
           </tr>
       </tbody>
@@ -70,7 +70,7 @@ https://github.com/ngocjohn/hass-config/assets/96962827/acc1a4db-b92e-4ab1-ac9d-
 ### Add-ons
 - Advanced SSH & Web Terminal (24.2.1)
 - ArgonOne Active Linear Cooling (31a)
-- Cloudflared (7.0.22)
+- Cloudflared (7.0.23)
 - DbStats (0.5.12)
 - eufy-sdk bridge (0.8.2)
 - File editor (6.3.1)
@@ -79,17 +79,18 @@ https://github.com/ngocjohn/hass-config/assets/96962827/acc1a4db-b92e-4ab1-ac9d-
 - MariaDB (4.0.0)
 - Matter Server (9.3.0)
 - Mosquitto broker (7.1.3)
-- Music Assistant (2.10.13)
+- Music Assistant (2.10.15)
 - Node-RED (22.2.2)
 - phpMyAdmin (0.14.1)
 - Piper (2.5.4)
 - Provider Watcher (2.0.0.20261007000345)
-- PS5 MQTT (1.9.3)
+- PS5 MQTT (1.9.4)
 - Samba share (12.11.0)
 - Speech-to-Phrase (1.4.5)
+- VisionState (0.15.0)
 - Xiaomi Mi Scale (0.3.6)
-- Z2M Device Tracker (2.5.0)
-- Zigbee2MQTT (2.14.3-1)
+- Z2M Device Tracker (2.7.1)
+- Zigbee2MQTT (2.14.4-1)
 </details>
 
 <details>
@@ -112,29 +113,29 @@ https://github.com/ngocjohn/hass-config/assets/96962827/acc1a4db-b92e-4ab1-ac9d-
 - [Google Home Exposure Manager](https://github.com/NathanMagnus/GoogleHomeExposureManager) `(v0.3.0b1)`
 - [Govee](https://github.com/LaggAt/hacs-govee) `(2025.7.1)`
 - [Hass Favicon](https://github.com/thomasloven/hass-favicon) `(10.4)`
-- [Home Connect Direct](https://github.com/Asmir1975/homeconnect_direct) `(1.13.2)`
+- [Home Connect Direct](https://github.com/Asmir1975/homeconnect_direct) `(1.13.3)`
 - [Home Intercom](https://github.com/mdj2812/home-intercom) `(v2.2.1)`
 - [Home Weather](https://github.com/zodyking/home-weather) `(v1.0.67)`
 - [Ingress](https://github.com/lovelylain/hass_ingress) `(1.4.0)`
 - [Lunar Phase](https://github.com/ngocjohn/lunar-phase) `(v0.3.0)`
-- [Mercedesme 2020](https://github.com/ReneNulschDE/mbapi2020) `(v0.44.0)`
+- [Mercedesme 2020](https://github.com/ReneNulschDE/mbapi2020) `(v0.45.0)`
 - [Node Red Companion](https://github.com/zachowj/hass-node-red) `(v5.0.0)`
 - [Ookla Speedtest](https://github.com/soulripper13/hass-speedtest-ookla) `(v3.1.6)`
 - [Philips Airpurifier (With Coap)](https://github.com/kongo09/philips-airpurifier-coap) `(v0.37)`
 - [Plex Recently Added](https://github.com/custom-components/sensor.plex_recently_added) `(0.6.2)`
 - [Remote Home Assistant](https://github.com/custom-components/remote_homeassistant) `(4.6)`
-- [Rohlík.Cz Custom Integration](https://github.com/dvejsada/HA-RohlikCZ) `(v1.2.0)`
+- [Rohlík.Cz Custom Integration](https://github.com/dvejsada/HA-RohlikCZ) `(v1.3.0)`
 - [Samsungtv Smart](https://github.com/ollo69/ha-samsungtv-smart) `(v0.14.5)`
 - [Samsungtv Tizen](https://github.com/jaruba/ha-samsungtv-tizen) `(v1.6.1)`
 - [Simpleicons](https://github.com/vigonotion/hass-simpleicons) `(v2.4.1)`
-- [Spook 👻 Your Homie](https://github.com/frenck/spook) `(v5.11.1)`
-- [Spotifyplus](https://github.com/thlucas1/homeassistantcomponent_spotifyplus) `(v1.0.224)`
-- [Uix](https://github.com/Lint-Free-Technology/uix) `(v9.1.0)`
+- [Spook 👻 Your Homie](https://github.com/frenck/spook) `(v5.12.0)`
+- [Spotifyplus](https://github.com/thlucas1/homeassistantcomponent_spotifyplus) `(v1.0.226)`
+- [Uix](https://github.com/Lint-Free-Technology/uix) `(v9.2.0)`
 - [Weather.Com](https://github.com/jaydeethree/Home-Assistant-weatherdotcom) `(2.0.1)`
 - [Webrtc Camera](https://github.com/AlexxIT/WebRTC) `(v3.6.1)`
 - [Xiaomi Cloud Map Extractor](https://github.com/PiotrMachowski/Home-Assistant-custom-components-Xiaomi-Cloud-Map-Extractor) `(v3.0.0-alpha-21)`
 - [Xiaomi Miot](https://github.com/al-one/hass-xiaomi-miot) `(v1.1.6)`
-- [Z2M Device Tracker](https://github.com/tempus2016/z2m-device-tracker) `(v2.5.0)`
+- [Z2M Device Tracker](https://github.com/tempus2016/z2m-device-tracker) `(v2.7.1)`
 </details>
 
 <details>
@@ -146,10 +147,10 @@ https://github.com/ngocjohn/hass-config/assets/96962827/acc1a4db-b92e-4ab1-ac9d-
 - [Apexcharts Card](https://github.com/RomRider/apexcharts-card) `(v2.2.3)`
 - [Apple Tv Remote Control](https://github.com/madmicio/Apple-Tv-Card) `(1.02)`
 - [Atomic Calendar Revive](https://github.com/totaldebug/atomic-calendar-revive) `(v10.3.1)`
-- [Auto Entities](https://github.com/Lint-Free-Technology/lovelace-auto-entities) `(v2.8.4)`
+- [Auto Entities](https://github.com/Lint-Free-Technology/lovelace-auto-entities) `(v2.9.1)`
 - [Bar Card](https://github.com/spacerokk/bar-card) `(v4.0.8)`
-- [Button Card](https://github.com/custom-cards/button-card) `(v7.1.0-dev.2)`
-- [Clock Weather Card](https://github.com/pkissling/clock-weather-card) `(v3.1.0)`
+- [Button Card](https://github.com/custom-cards/button-card) `(v7.1.1)`
+- [Clock Weather Card](https://github.com/pkissling/clock-weather-card) `(v3.2.0)`
 - [Custom Features For Home Assistant Cards](https://github.com/Nerwyn/custom-card-features) `(4.11.3)`
 - [Custom Icons](https://github.com/Mariusthvdb/custom-icons) `(v0.3.7)`
 - [Dashboard Hotkeys](https://github.com/t0m1o1/HA-hotkeys) `(None)`
@@ -170,12 +171,12 @@ https://github.com/ngocjohn/hass-config/assets/96962827/acc1a4db-b92e-4ab1-ac9d-
 - [Logbook Card](https://github.com/royto/logbook-card) `(2.5.6)`
 - [Lovelace Touchpad Card](https://github.com/michalowskil/lovelace-touchpad-card) `(v0.17.1)`
 - [Lunar Phase Card](https://github.com/ngocjohn/lunar-phase-card) `(v1.19.1)`
-- [M3 Cards](https://github.com/j0sp0r/m3-cards) `(v2.11.0)`
+- [M3 Cards](https://github.com/j0sp0r/m3-cards) `(v2.13.0)`
 - [Mass Search Card](https://github.com/fastxl2024/mass-search-card) `(v0.7.3)`
-- [Maxi Media Player](https://github.com/punxaphil/maxi-media-player) `(v10.9.1)`
+- [Maxi Media Player](https://github.com/punxaphil/maxi-media-player) `(v10.11.0)`
 - [Mediocre Hass Media Player Cards](https://github.com/antontanderup/mediocre-hass-media-player-cards) `(v0.30.0)`
 - [Mini Graph Card](https://github.com/kalkih/mini-graph-card) `(v0.13.0)`
-- [Mini Media Player](https://github.com/kalkih/mini-media-player) `(v1.16.12)`
+- [Mini Media Player](https://github.com/kalkih/mini-media-player) `(v1.17.0)`
 - [Modern Circular Gauge](https://github.com/selvalt7/modern-circular-gauge) `(v0.15.0)`
 - [More Info Custom](https://github.com/ngocjohn/more-info-custom) `(v1.0.0)`
 - [Multiple Entity Row](https://github.com/benct/lovelace-multiple-entity-row) `(v4.13.1)`
@@ -192,7 +193,7 @@ https://github.com/ngocjohn/hass-config/assets/96962827/acc1a4db-b92e-4ab1-ac9d-
 - [State Switch](https://github.com/thomasloven/lovelace-state-switch) `(1.9.6)`
 - [Streamline Card](https://github.com/brunosabot/streamline-card) `(v0.2.2)`
 - [Swipe Card](https://github.com/bramkragten/swipe-card) `(v5.0.0)`
-- [Timer Bar Card](https://github.com/rianadon/timer-bar-card) `(v1.31.1)`
+- [Timer Bar Card](https://github.com/rianadon/timer-bar-card) `(v1.32.0)`
 - [Track History Card](https://github.com/sergon2000/lovelace-track-history-card) `(v1.6.0)`
 - [Tv Remote Card (With Touchpad And Haptic Feedback)](https://github.com/usernein/tv-card) `(v0.5.2)`
 - [Upcoming Media Card](https://github.com/xZetsubou/upcoming-media-card) `(None)`
