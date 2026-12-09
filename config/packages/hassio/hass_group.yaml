@@ -85,6 +85,7 @@ group:
       - light.office_led_light_strip
       - light.bedroom_ripple_mood_light
       - light.sony_tv_backlight
+      - light.vanesska_ceiling_light
       # - light.yeelink_bslamp2_409e_light
   ## SECURITY - SENSORS GROUP ##
   motion_sensors:

@@ -92,6 +92,7 @@ recorder:
       - sensor.rx_*
       - sensor.kids_room_*
       - sensor.tmdb_*
+      - sensor.nhat_minh_*
   include:
     entities:
       - device_tracker.viet_ngoc_samsung
@@ -123,6 +124,8 @@ recorder:
       - light.office_led_light_strip
       - light.bedroom_ripple_mood_light
       - light.sony_tv_backlight
+      - light.vanesska_ceiling_light
+      - light.balcony_sonoff_plug
 
 # ACTIVITY LOGBOOK - https://www.home-assistant.io/integrations/logbook/
 logbook:

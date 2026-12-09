@@ -647,28 +647,6 @@
         \"idle\", \"paused\", \"charging\"] %}\n  switch.turn_off\n{% else %}\n  switch.turn_on\n{%
         endif %}\n"
   mode: restart
-- id: '1772062903747'
-  alias: shoutrr test
-  description: ''
-  triggers:
-  - trigger: webhook
-    allowed_methods:
-    - POST
-    - PUT
-    local_only: true
-    webhook_id: vehicle_update
-  conditions: []
-  actions:
-  - action: persistent_notification.create
-    metadata: {}
-    data:
-      title: '{{ trigger.json.title }}
-
-        '
-      message: '{{ trigger.json.message }}
-
-        '
-  mode: single
 - id: '1772445703149'
   alias: Turn off google cast
   description: ''
@@ -945,26 +923,6 @@
       media_title: '{{media_title}}'
       media_artist: '{{media_artist}}'
   mode: single
-- id: '1780353611645'
-  alias: Telegram bot event triiger
-  description: Telegram bit
-  triggers:
-  - trigger: state
-    entity_id:
-    - event.habot_update_event
-  conditions:
-  - condition: state
-    entity_id: event.habot_update_event
-    attribute: event_type
-    state: telegram_attachment
-  actions:
-  - action: notify.persistent_notification
-    data:
-      message: 'Received a file. MIME type   : {{ trigger.to_state.attributes.file_mime_type
-        }} Size (bytes): {{ trigger.to_state.attributes.file_size }} File ID     :
-        {{ trigger.to_state.attributes.file_id }} File name   : {{ trigger.to_state.attributes.file_name
-        }}'
-  mode: single
 - id: '1781468512006'
   alias: Restart Govee Addon
   description: ''
@@ -1151,89 +1109,6 @@
       - cover.double
       - cover.right
       - cover.window
-  mode: single
-- id: '1786050352078'
-  alias: Camera Event Snapshot
-  description: ''
-  triggers:
-  - trigger: state
-    entity_id:
-    - binary_sensor.kids_room_streaming
-    - binary_sensor.doorway_streaming
-    - binary_sensor.terasa_streaming
-    to:
-    - 'on'
-    for:
-      hours: 0
-      minutes: 0
-      seconds: 10
-    id: streaming
-  - trigger: event.received
-    target:
-      device_id:
-      - 0b57f4d5d68e33cddd6f9cb6bca22a05
-      - b9a9ff4923b8ea90db2ead1f27e78239
-    options:
-      event_type:
-      - person
-      - motion
-    id: streaming
-    enabled: false
-  - trigger: time_pattern
-    hours: /1
-    id: time_cron
-    enabled: true
-  conditions: []
-  actions:
-  - choose:
-    - conditions:
-      - condition: trigger
-        id:
-        - time_cron
-      sequence:
-      - action: shell_command.eufy_stream
-        metadata: {}
-        data: {}
-      - repeat:
-          for_each:
-          - camera.doorway
-          - camera.kids_room
-          - camera.terasa
-          sequence:
-          - action: script.turn_on
-            data:
-              variables:
-                camera_entity: '{{repeat.item}}'
-            target:
-              entity_id: script.cam_snapshot_tmp
-          - delay:
-              hours: 0
-              minutes: 0
-              seconds: 7
-              milliseconds: 0
-        enabled: false
-      - action: delete.files_in_folder
-        metadata: {}
-        data:
-          folder: /config/www/tmp/snapshot/
-          time: 3600
-          no_warn: true
-          only_extensions:
-          - .png
-          - .jpg
-    - conditions:
-      - condition: trigger
-        id:
-        - streaming
-        enabled: true
-      sequence:
-      - action: script.turn_on
-        data:
-          variables:
-            camera_entity: '{{trigger.to_state.entity_id}}'
-        target:
-          entity_id: script.cam_snapshot_tmp
-    enabled: true
   mode: single
 - id: '1789166611122'
   alias: bedroom motion

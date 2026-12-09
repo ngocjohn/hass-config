@@ -970,23 +970,23 @@ camera:
   #         [[[
   #           return variables.entity_id;
   #         ]]]
-  tap_action:
-    action: fire-dom-event
-    uix:
-      action: popover
-      data:
-        width: large
-        without_header: true
-        card:
-          type: picture
-          image_entity: >
-            [[[ return variables.image_entity; ]]]
-        uix:
-          style:
-            $: |
-              .body {
-                padding: 0 !important;
-              }
+  # tap_action:
+  #   action: fire-dom-event
+  #   uix:
+  #     action: popover
+  #     data:
+  #       width: large
+  #       without_header: true
+  #       card:
+  #         type: picture
+  #         image_entity: >
+  #           [[[ return variables.image_entity; ]]]
+  #       uix:
+  #         style:
+  #           $: |
+  #             .body {
+  #               padding: 0 !important;
+  #             }
   # tap_action:
   #   action: call-service
   #   service: script.turn_on
@@ -999,7 +999,8 @@ camera:
   #         ]]]
   #   target:
   #     entity_id: script.cam_snapshot_tmp
-
+  tap_action:
+    action: more-info
   styles:
     card:
       - padding: 8%
