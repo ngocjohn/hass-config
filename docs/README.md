@@ -10,7 +10,7 @@ Hey there! Welcome to my little corner of the tech world! 👨‍💻
 
 This is where I store all the cool configurations for my Home Assistant system. Well, it's a mix of awesome codes and setups I discovered from the Home Assistant community. Seriously, those folks are wizards! 🧙‍♂️ As a bit of an internet newbie turned tech enthusiast, I stumbled upon the magic of IT, and this repository is my way of sharing the joy and knowledge I've gained along the way. Dive in, explore, and let the tech magic begin! ✨
 
-I frequently refresh my configuration files. My current Home Assistant version is <b>2026.12.1</b>. If you find something you like, don't forget to give my repository a ⭐️!
+I frequently refresh my configuration files. My current Home Assistant version is <b>2026.12.2</b>. If you find something you like, don't forget to give my repository a ⭐️!
 
 ## Some of my projects for Home Assistant
 
@@ -49,11 +49,11 @@ https://github.com/ngocjohn/hass-config/assets/96962827/acc1a4db-b92e-4ab1-ac9d-
           <tr>
               <td>49,995 </td>
               <td>35</td>
-              <td>368</td>
+              <td>365</td>
               <td>71</td>
               <td>67</td>
               <td>38</td>
-              <td>1861</td>
+              <td>1863</td>
               <td>312</td>
               <td>28</td>
           </tr>
@@ -79,16 +79,16 @@ https://github.com/ngocjohn/hass-config/assets/96962827/acc1a4db-b92e-4ab1-ac9d-
 - MariaDB (4.0.0)
 - Matter Server (9.3.0)
 - Mosquitto broker (7.1.3)
-- Music Assistant (2.10.15)
+- Music Assistant (2.10.16)
 - Node-RED (22.2.2)
 - phpMyAdmin (0.14.1)
 - Piper (2.5.5)
 - Provider Watcher (2.0.0.20261007000345)
-- PS5 MQTT (1.9.4)
+- PS5 MQTT (1.9.5)
 - Samba share (12.11.0)
-- Shepherd (3.1.0)
+- Shepherd (3.2.1)
 - Speech-to-Phrase (1.4.5)
-- VisionState (0.15.0)
+- VisionState (0.16.0)
 - Xiaomi Mi Scale (0.3.6)
 - Zigbee2MQTT (2.14.4-1)
 </details>
@@ -97,7 +97,7 @@ https://github.com/ngocjohn/hass-config/assets/96962827/acc1a4db-b92e-4ab1-ac9d-
   <summary>Custom integrations</summary>
 
 ### Custom integrations
-- [Adaptive Lighting](https://github.com/basnijholt/adaptive-lighting) `(v1.34.1)`
+- [Adaptive Lighting](https://github.com/basnijholt/adaptive-lighting) `(v1.35.1)`
 - [Baby Tracker](https://github.com/HertBox/ha-baby-tracker) `(v1.0.0)`
 - [Better Thermostat](https://github.com/KartoffelToby/better_thermostat) `(2.0.1)`
 - [Bravia Rest Api](https://github.com/cmos486/Bravia-REST-API) `(v1.8.0)`
@@ -125,11 +125,11 @@ https://github.com/ngocjohn/hass-config/assets/96962827/acc1a4db-b92e-4ab1-ac9d-
 - [Rohlík.Cz Custom Integration](https://github.com/dvejsada/HA-RohlikCZ) `(v1.3.0)`
 - [Samsungtv Smart](https://github.com/ollo69/ha-samsungtv-smart) `(v0.14.5)`
 - [Samsungtv Tizen](https://github.com/jaruba/ha-samsungtv-tizen) `(v1.6.1)`
-- [Shepherd](https://github.com/tempus2016/z2m-device-tracker) `(v3.1.0)`
+- [Shepherd](https://github.com/tempus2016/z2m-device-tracker) `(v3.2.1)`
 - [Simpleicons](https://github.com/vigonotion/hass-simpleicons) `(v2.4.1)`
 - [Spook 👻 Your Homie](https://github.com/frenck/spook) `(v5.12.0)`
 - [Spotifyplus](https://github.com/thlucas1/homeassistantcomponent_spotifyplus) `(v1.0.226)`
-- [Uix](https://github.com/Lint-Free-Technology/uix) `(v9.2.0)`
+- [Uix](https://github.com/Lint-Free-Technology/uix) `(v9.2.1)`
 - [Weather.Com](https://github.com/jaydeethree/Home-Assistant-weatherdotcom) `(2.0.1)`
 - [Webrtc Camera](https://github.com/AlexxIT/WebRTC) `(v3.7.0)`
 - [Xiaomi Cloud Map Extractor](https://github.com/PiotrMachowski/Home-Assistant-custom-components-Xiaomi-Cloud-Map-Extractor) `(v3.0.0-alpha-21)`
@@ -142,7 +142,7 @@ https://github.com/ngocjohn/hass-config/assets/96962827/acc1a4db-b92e-4ab1-ac9d-
 ### Lovelace plugins
 - [Advanced Camera Card](https://github.com/dermotduffy/advanced-camera-card) `(v8.2.0)`
 - [Air Quality Card](https://github.com/firstof9/ha-air-quality-card) `(0.6.0)`
-- [Apexcharts Card](https://github.com/RomRider/apexcharts-card) `(v2.3.0)`
+- [Apexcharts Card](https://github.com/RomRider/apexcharts-card) `(v2.5.1)`
 - [Apple Tv Remote Control](https://github.com/madmicio/Apple-Tv-Card) `(1.02)`
 - [Atomic Calendar Revive](https://github.com/totaldebug/atomic-calendar-revive) `(v10.3.1)`
 - [Auto Entities](https://github.com/Lint-Free-Technology/lovelace-auto-entities) `(v2.9.1)`
@@ -169,7 +169,7 @@ https://github.com/ngocjohn/hass-config/assets/96962827/acc1a4db-b92e-4ab1-ac9d-
 - [Logbook Card](https://github.com/royto/logbook-card) `(2.5.6)`
 - [Lovelace Touchpad Card](https://github.com/michalowskil/lovelace-touchpad-card) `(v0.17.1)`
 - [Lunar Phase Card](https://github.com/ngocjohn/lunar-phase-card) `(v1.19.1)`
-- [M3 Cards](https://github.com/j0sp0r/m3-cards) `(v2.16.0)`
+- [M3 Cards](https://github.com/j0sp0r/m3-cards) `(v2.17.0)`
 - [Mass Search Card](https://github.com/fastxl2024/mass-search-card) `(v0.7.3)`
 - [Maxi Media Player](https://github.com/punxaphil/maxi-media-player) `(v10.12.0)`
 - [Mediocre Hass Media Player Cards](https://github.com/antontanderup/mediocre-hass-media-player-cards) `(v0.30.0)`
