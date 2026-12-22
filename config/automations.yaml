@@ -937,6 +937,7 @@
       hours: 0
       minutes: 5
       seconds: 0
+    from:
   conditions: []
   actions:
   - action: hassio.addon_restart
@@ -1120,55 +1121,82 @@
       device_id: 403aaf4aa49f91c2cdd5436ce30948e7
     options:
       behavior: first
-  conditions: []
+  conditions:
+  - condition: zone.in_zone
+    target:
+      entity_id: person.viet_ngoc
+    options:
+      behavior: any
+      for: 00:00:00
+      zone: zone.home
   actions:
-  - action: notify.mobile_app_viet_ngoc_samsung
-    metadata: {}
-    data:
-      message: Motion
-      title: '{{ entity_name(trigger.to_state.entity_id) }}'
-      data:
-        tag: motion_samsung_alert
-    enabled: false
-  - action: scene.create
-    metadata: {}
-    data:
-      scene_id: office_strip_alert
-      snapshot_entities:
-      - light.office_led_light_strip
-  - action: light.turn_on
-    metadata: {}
-    target:
-      entity_id: light.office_led_light_strip
-    data:
-      effect: Police
-  - delay:
-      hours: 0
-      minutes: 0
-      seconds: 3
-      milliseconds: 0
-  - action: light.turn_on
-    metadata: {}
-    target:
-      entity_id: light.office_led_light_strip
-    data:
-      effect: Stop
-  - action: scene.turn_on
-    metadata: {}
-    target:
-      entity_id: scene.office_strip_alert
-    data: {}
-  - action: scene.delete
-    metadata: {}
-    target:
-      entity_id: scene.office_strip_alert
-    data: {}
-  - action: notify.mobile_app_viet_ngoc_samsung
-    metadata: {}
-    data:
-      message: clear_notification
-      data:
-        tag: motion_samsung_alert
+  - parallel:
+    - sequence:
+      - action: scene.create
+        metadata: {}
+        data:
+          scene_id: office_strip_alert
+          snapshot_entities:
+          - light.office_led_light_strip
+      - action: light.turn_on
+        metadata: {}
+        target:
+          entity_id: light.office_led_light_strip
+        data:
+          effect: Police
+      - delay:
+          hours: 0
+          minutes: 0
+          seconds: 3
+          milliseconds: 0
+      - action: light.turn_on
+        metadata: {}
+        target:
+          entity_id: light.office_led_light_strip
+        data:
+          effect: Stop
+      - action: scene.turn_on
+        metadata: {}
+        target:
+          entity_id: scene.office_strip_alert
+        data: {}
+      - action: scene.delete
+        metadata: {}
+        target:
+          entity_id: scene.office_strip_alert
+        data: {}
+      alias: light strip alert
+    - sequence:
+      - condition: state
+        state:
+        - office
+        entity_id: sensor.viet_ngoc_samsung_wi_fi_bssid
+      - action: notify.mobile_app_viet_ngoc_samsung
+        metadata: {}
+        data:
+          message: '{{ device_name(trigger.to_state.entity_id) | replace("Motion Sensor
+            ", "") }}'
+          data:
+            tag: motion_samsung_alert
+            timeout: 10
+            channel: motion_samsung
+            notification_icon: mdi:motion-sensor
+          title: Motion
+        enabled: true
+      - delay:
+          hours: 0
+          minutes: 0
+          seconds: 3
+          milliseconds: 0
+        enabled: false
+      - action: notify.mobile_app_viet_ngoc_samsung
+        metadata: {}
+        data:
+          message: clear_notification
+          data:
+            tag: motion_samsung_alert
+        enabled: false
+      alias: phone notify
   mode: restart
 - id: '1791159455493'
   alias: Baby Tracker – feeding reminder
@@ -1181,6 +1209,7 @@
       celulares:
       - 742d84d464b0f069998be385b3db2393
       - c57bc06580e33e4dcb78e3e97d02b878
+      repeticiones: 6
 - id: '1791166044303'
   alias: Baby Tracker – notification buttons
   description: ''
@@ -1220,7 +1249,7 @@
       entity_id: number.zhimi_mb4_b008_favorite_speed
     data:
       value: '{{to_value}}'
-  mode: single
+  mode: restart
 - id: '1794263321261'
   alias: Sony YouTube TizenTube
   description: Automatically switches the Sony Bravia TV to the TizenTube app when
@@ -1293,6 +1322,7 @@
           entity_id:
           - switch.eve_socket
           - switch.balcony_sonoff_plug
+          - switch.christmas_tree
         data: {}
     - conditions:
       - condition: trigger
@@ -1306,4 +1336,4 @@
           - switch.eve_socket
           - switch.balcony_sonoff_plug
         data: {}
-  mode: single
+  mode: restart

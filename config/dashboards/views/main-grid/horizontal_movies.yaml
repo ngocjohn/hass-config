@@ -16,10 +16,11 @@
       mediaquery: '(min-width: 1441px)'
   cards:
     - type: custom:streamline-card
-      template: grid_heading
+      template: grid_heading_url
       variables:
         - heading_title: 'Movies'
-        - link: https://debridmediamanager.com/
+        - path: https://debridmediamanager.com/
+        - path_replace: true
     - type: grid
       columns: 1
       square: true

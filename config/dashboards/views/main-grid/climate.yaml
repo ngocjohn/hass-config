@@ -3,12 +3,35 @@
 #                  CLIMATE                      #
 #                                               #
 #################################################
-- type: grid
+# - type: grid
+#   view_layout:
+#     grid-area: climate
+#     show:
+#       mediaquery: '(min-height: 463px)'
+#   title: Climate
+#   columns: 2
+#   square: true
+#   cards: !include ../../shared/grid-cards/climate-status.yaml
+
+- type: custom:layout-card
+  layout_type: custom:grid-layout
+  layout:
+    margin: 0
+    padding: 0
+    grid-template-columns: 1fr
+    grid-template-rows: min-content 1fr
   view_layout:
     grid-area: climate
     show:
       mediaquery: '(min-height: 463px)'
-  title: Climate
-  columns: 2
-  square: true
-  cards: !include ../../shared/grid-cards/climate-status.yaml
+  cards:
+    - type: custom:streamline-card
+      template: grid_heading
+      variables:
+        - heading_title: 'Climate'
+        - path: /climate
+    - type: grid
+      # title: Climate
+      columns: 2
+      square: true
+      cards: !include ../../shared/grid-cards/climate-status.yaml

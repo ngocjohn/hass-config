@@ -16,46 +16,46 @@ template:
         turn_off:
           - action: shell_command.lock_mac
         default_entity_id: switch.macbook
-        state: "{{ is_state('binary_sensor.macbook_air_active', 'on') }}"
+        state: "{{ is_state('binary_sensor.mac_os_active', 'on') }}"
         name: macbook
       - unique_id: sw_office_humid
         turn_on:
           - target:
               entity_id:
-                - fan.office_ripple_ripple
+                - fan.office_ripple_air_diffuser
             action: fan.turn_on
         turn_off:
           - target:
               entity_id:
-                - fan.office_ripple_ripple
+                - fan.office_ripple_air_diffuser
             action: fan.turn_off
         default_entity_id: switch.office_humidifier
-        state: "{{ is_state('fan.office_ripple_ripple', 'on') }}"
+        state: "{{ is_state('fan.office_ripple_air_diffuser', 'on') }}"
         name: office_humidifier
       - unique_id: sw_bedroom_humid
         turn_on:
           - target:
               entity_id:
-                - fan.bedroom_ripple_ripple
+                - fan.bedroom_ripple_air_diffuser
             action: fan.turn_on
         turn_off:
           - target:
               entity_id:
-                - fan.bedroom_ripple_ripple
+                - fan.bedroom_ripple_air_diffuser
             action: fan.turn_off
         default_entity_id: switch.bedroom_humidifier
-        state: "{{ is_state('fan.bedroom_ripple_ripple', 'on') }}"
+        state: "{{ is_state('fan.bedroom_ripple_air_diffuser', 'on') }}"
         name: bedroom_humidifier
-      - unique_id: watchtower_switch
-        turn_on:
-          - action: shell_command.unpause_watchtower
-          - event: DOCKER_CONTAINER_UPDATE
-        turn_off:
-          - action: shell_command.pause_watchtower
-          - event: DOCKER_CONTAINER_UPDATE
-        default_entity_id: switch.watchtower
-        name: Watchtower
-        state: "{{ is_state('binary_sensor.docker_watchtower', 'on') }}"
+      # - unique_id: watchtower_switch
+      #   turn_on:
+      #     - action: shell_command.unpause_watchtower
+      #     - event: DOCKER_CONTAINER_UPDATE
+      #   turn_off:
+      #     - action: shell_command.pause_watchtower
+      #     - event: DOCKER_CONTAINER_UPDATE
+      #   default_entity_id: switch.watchtower
+      #   name: Watchtower
+      #   state: "{{ is_state('binary_sensor.docker_watchtower', 'on') }}"
 
   # Humidifier
 generic_hygrostat:

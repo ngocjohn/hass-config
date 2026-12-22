@@ -9,7 +9,12 @@
     "@ReneNulschDE"
   ],
   "config_flow": true,
-  "dependencies": [],
+  "connectivity": [
+    "cloud"
+  ],
+  "dependencies": [
+    "http"
+  ],
   "documentation": "https://github.com/ReneNulschDE/mbapi2020",
   "integration_type": "hub",
   "iot_class": "cloud_push",
@@ -20,5 +25,5 @@
   "requirements": [
     "protobuf>=3.19.5"
   ],
-  "version": "v0.45.0"
+  "version": "v0.46.1"
 }

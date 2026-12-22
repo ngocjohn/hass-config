@@ -10,7 +10,7 @@ Hey there! Welcome to my little corner of the tech world! 👨‍💻
 
 This is where I store all the cool configurations for my Home Assistant system. Well, it's a mix of awesome codes and setups I discovered from the Home Assistant community. Seriously, those folks are wizards! 🧙‍♂️ As a bit of an internet newbie turned tech enthusiast, I stumbled upon the magic of IT, and this repository is my way of sharing the joy and knowledge I've gained along the way. Dive in, explore, and let the tech magic begin! ✨
 
-I frequently refresh my configuration files. My current Home Assistant version is <b>2026.12.2</b>. If you find something you like, don't forget to give my repository a ⭐️!
+I frequently refresh my configuration files. My current Home Assistant version is <b>2026.12.3</b>. If you find something you like, don't forget to give my repository a ⭐️!
 
 ## Some of my projects for Home Assistant
 
@@ -47,15 +47,15 @@ https://github.com/ngocjohn/hass-config/assets/96962827/acc1a4db-b92e-4ab1-ac9d-
       </thead>
       <tbody>
           <tr>
-              <td>49,995 </td>
+              <td>50,108 </td>
               <td>35</td>
-              <td>365</td>
-              <td>71</td>
-              <td>67</td>
-              <td>38</td>
-              <td>1863</td>
-              <td>312</td>
-              <td>28</td>
+              <td>366</td>
+              <td>72</td>
+              <td>68</td>
+              <td>37</td>
+              <td>1913</td>
+              <td>322</td>
+              <td>30</td>
           </tr>
       </tbody>
   </table>
@@ -70,7 +70,7 @@ https://github.com/ngocjohn/hass-config/assets/96962827/acc1a4db-b92e-4ab1-ac9d-
 ### Add-ons
 - Advanced SSH & Web Terminal (24.2.1)
 - ArgonOne Active Linear Cooling (31a)
-- Cloudflared (7.0.23)
+- Cloudflared (7.1.0)
 - DbStats (0.5.12)
 - eufy-sdk bridge (0.9.0)
 - File editor (6.3.1)
@@ -79,14 +79,14 @@ https://github.com/ngocjohn/hass-config/assets/96962827/acc1a4db-b92e-4ab1-ac9d-
 - MariaDB (4.0.0)
 - Matter Server (9.3.0)
 - Mosquitto broker (7.1.3)
-- Music Assistant (2.10.16)
+- Music Assistant (2.11.1)
 - Node-RED (22.2.2)
 - phpMyAdmin (0.14.1)
-- Piper (2.5.5)
+- Piper (2.5.7)
 - Provider Watcher (2.0.0.20261007000345)
-- PS5 MQTT (1.9.5)
+- PS5 MQTT (1.9.6)
 - Samba share (12.11.0)
-- Shepherd (3.2.1)
+- Shepherd (3.5.1)
 - Speech-to-Phrase (1.4.5)
 - VisionState (0.16.0)
 - Xiaomi Mi Scale (0.3.6)
@@ -102,7 +102,8 @@ https://github.com/ngocjohn/hass-config/assets/96962827/acc1a4db-b92e-4ab1-ac9d-
 - [Better Thermostat](https://github.com/KartoffelToby/better_thermostat) `(2.0.1)`
 - [Bravia Rest Api](https://github.com/cmos486/Bravia-REST-API) `(v1.8.0)`
 - [Browser Mod](https://github.com/thomasloven/hass-browser_mod) `(v3.5.0)`
-- [Custom Icons](https://github.com/thomasloven/hass-custom_icons) `(v1.0.2)`
+- [Custom Icons](https://github.com/thomasloven/hass-custom_icons) `(v1.1.1)`
+- [Device Tools](https://github.com/EuleMitKeule/device-tools) `(2.1.1)`
 - [Dyson](https://github.com/cmgrayb/hass-dyson) `(v0.40.1)`
 - [Eufy Sdk](https://github.com/mega-yfue/ha-eufy-sdk) `(0.8.0)`
 - [Extended Openai Conversation](https://github.com/jekalmin/extended_openai_conversation) `(2.0.3)`
@@ -110,28 +111,23 @@ https://github.com/ngocjohn/hass-config/assets/96962827/acc1a4db-b92e-4ab1-ac9d-
 - [Generate Readme](https://github.com/custom-components/readme) `(0.6.0b1)`
 - [Google Cloud Speech To Text](https://github.com/chatziko/ha-google-cloud-stt) `(v0.3.1)`
 - [Google Home Exposure Manager](https://github.com/NathanMagnus/GoogleHomeExposureManager) `(v0.3.0b1)`
-- [Govee](https://github.com/LaggAt/hacs-govee) `(2025.7.1)`
 - [Hass Favicon](https://github.com/thomasloven/hass-favicon) `(10.4)`
-- [Home Connect Direct](https://github.com/Asmir1975/homeconnect_direct) `(1.13.3)`
-- [Home Intercom](https://github.com/mdj2812/home-intercom) `(v2.2.1)`
+- [Home Connect Direct](https://github.com/Asmir1975/homeconnect_direct) `(1.13.4)`
 - [Ingress](https://github.com/lovelylain/hass_ingress) `(1.4.0)`
 - [Lunar Phase](https://github.com/ngocjohn/lunar-phase) `(v0.3.0)`
-- [Mercedesme 2020](https://github.com/ReneNulschDE/mbapi2020) `(v0.45.0)`
-- [Node Red Companion](https://github.com/zachowj/hass-node-red) `(v5.1.0)`
+- [Mercedesme 2020](https://github.com/ReneNulschDE/mbapi2020) `(v0.46.1)`
+- [Node Red Companion](https://github.com/zachowj/hass-node-red) `(v5.2.1)`
 - [Ookla Speedtest](https://github.com/soulripper13/hass-speedtest-ookla) `(v3.1.6)`
 - [Philips Airpurifier (With Coap)](https://github.com/kongo09/philips-airpurifier-coap) `(v0.37)`
-- [Plex Recently Added](https://github.com/custom-components/sensor.plex_recently_added) `(0.6.2)`
-- [Remote Home Assistant](https://github.com/custom-components/remote_homeassistant) `(4.6.1)`
+- [Remote Home Assistant](https://github.com/custom-components/remote_homeassistant) `(4.7)`
 - [Rohlík.Cz Custom Integration](https://github.com/dvejsada/HA-RohlikCZ) `(v1.3.0)`
-- [Samsungtv Smart](https://github.com/ollo69/ha-samsungtv-smart) `(v0.14.5)`
-- [Samsungtv Tizen](https://github.com/jaruba/ha-samsungtv-tizen) `(v1.6.1)`
-- [Shepherd](https://github.com/tempus2016/z2m-device-tracker) `(v3.2.1)`
+- [Samsungtv Smart](https://github.com/TheFab21/ha-samsungtv-smart) `(9.19.0)`
+- [Shepherd](https://github.com/tempus2016/z2m-device-tracker) `(v3.5.1)`
 - [Simpleicons](https://github.com/vigonotion/hass-simpleicons) `(v2.4.1)`
-- [Spook 👻 Your Homie](https://github.com/frenck/spook) `(v5.12.0)`
-- [Spotifyplus](https://github.com/thlucas1/homeassistantcomponent_spotifyplus) `(v1.0.226)`
-- [Uix](https://github.com/Lint-Free-Technology/uix) `(v9.2.1)`
+- [Spook 👻 Your Homie](https://github.com/frenck/spook) `(v6.1.0)`
+- [Uix](https://github.com/Lint-Free-Technology/uix) `(v10.0.0)`
 - [Weather.Com](https://github.com/jaydeethree/Home-Assistant-weatherdotcom) `(2.0.1)`
-- [Webrtc Camera](https://github.com/AlexxIT/WebRTC) `(v3.7.0)`
+- [Webrtc Camera](https://github.com/AlexxIT/WebRTC) `(v3.7.1)`
 - [Xiaomi Cloud Map Extractor](https://github.com/PiotrMachowski/Home-Assistant-custom-components-Xiaomi-Cloud-Map-Extractor) `(v3.0.0-alpha-21)`
 - [Xiaomi Miot](https://github.com/al-one/hass-xiaomi-miot) `(v1.1.6)`
 </details>
@@ -140,15 +136,15 @@ https://github.com/ngocjohn/hass-config/assets/96962827/acc1a4db-b92e-4ab1-ac9d-
   <summary>Lovelace plugins</summary>
 
 ### Lovelace plugins
-- [Advanced Camera Card](https://github.com/dermotduffy/advanced-camera-card) `(v8.2.0)`
+- [Advanced Camera Card](https://github.com/dermotduffy/advanced-camera-card) `(v8.3.0)`
 - [Air Quality Card](https://github.com/firstof9/ha-air-quality-card) `(0.6.0)`
-- [Apexcharts Card](https://github.com/RomRider/apexcharts-card) `(v2.5.1)`
+- [Apexcharts Card](https://github.com/RomRider/apexcharts-card) `(v3.2.0)`
 - [Apple Tv Remote Control](https://github.com/madmicio/Apple-Tv-Card) `(1.02)`
-- [Atomic Calendar Revive](https://github.com/totaldebug/atomic-calendar-revive) `(v10.3.1)`
+- [Atomic Calendar Revive](https://github.com/totaldebug/atomic-calendar-revive) `(v11.0.0)`
 - [Auto Entities](https://github.com/Lint-Free-Technology/lovelace-auto-entities) `(v2.9.1)`
 - [Bar Card](https://github.com/spacerokk/bar-card) `(v4.0.8)`
 - [Button Card](https://github.com/custom-cards/button-card) `(v7.1.1)`
-- [Clock Weather Card](https://github.com/pkissling/clock-weather-card) `(v3.2.0)`
+- [Clock Weather Card](https://github.com/pkissling/clock-weather-card) `(v3.2.1)`
 - [Custom Features For Home Assistant Cards](https://github.com/Nerwyn/custom-card-features) `(4.11.3)`
 - [Custom Icons](https://github.com/Mariusthvdb/custom-icons) `(v0.3.7)`
 - [Dashboard Hotkeys](https://github.com/t0m1o1/HA-hotkeys) `(None)`
@@ -156,29 +152,29 @@ https://github.com/ngocjohn/hass-config/assets/96962827/acc1a4db-b92e-4ab1-ac9d-
 - [Dual Axis Controller](https://github.com/mbb365/Dual-Axis-Controller-v4) `(v9.0.5)`
 - [Flex Table   Highly Customizable, Data Visualization](https://github.com/custom-cards/flex-table-card) `(v1.5)`
 - [Fold Entity Row](https://github.com/thomasloven/lovelace-fold-entity-row) `(v.2.3.2)`
-- [Geo Clock Card](https://github.com/jpettitt/geo-clock-card) `(v0.4.0)`
+- [Geo Clock Card](https://github.com/jpettitt/geo-clock-card) `(v0.5.0)`
 - [Ha Floorplan 🖌🎨 | Your Imagination (Almost) Defines The Limits](https://github.com/ExperienceLovelace/ha-floorplan) `(v1.1.5)`
 - [History Explorer Card](https://github.com/SpangleLabs/history-explorer-card) `(v1.0.54)`
 - [Honeycomb Menu](https://github.com/Sian-Lee-SA/honeycomb-menu) `(0.14.8)`
 - [Horizon Card](https://github.com/rejuvenate/lovelace-horizon-card) `(v1.5.3)`
 - [Hui Element](https://github.com/thomasloven/lovelace-hui-element) `(None)`
-- [Ingress Webpage Card](https://github.com/lovelylain/ha-addon-iframe-card) `(1.0.4)`
+- [Ingress Webpage Card](https://github.com/lovelylain/ha-addon-iframe-card) `(1.0.5)`
 - [Kiosk Mode](https://github.com/NemesisRE/kiosk-mode) `(v16.1.0)`
 - [Layout Card](https://github.com/thomasloven/lovelace-layout-card) `(v2.4.7)`
 - [Local Conditional Card](https://github.com/PiotrMachowski/Home-Assistant-Lovelace-Local-Conditional-card) `(v2.1.4)`
 - [Logbook Card](https://github.com/royto/logbook-card) `(2.5.6)`
 - [Lovelace Touchpad Card](https://github.com/michalowskil/lovelace-touchpad-card) `(v0.17.1)`
 - [Lunar Phase Card](https://github.com/ngocjohn/lunar-phase-card) `(v1.19.1)`
-- [M3 Cards](https://github.com/j0sp0r/m3-cards) `(v2.17.0)`
+- [M3 Cards](https://github.com/j0sp0r/m3-cards) `(v2.20.0)`
 - [Mass Search Card](https://github.com/fastxl2024/mass-search-card) `(v0.7.3)`
-- [Maxi Media Player](https://github.com/punxaphil/maxi-media-player) `(v10.12.0)`
+- [Maxi Media Player](https://github.com/punxaphil/maxi-media-player) `(v10.19.0)`
 - [Mediocre Hass Media Player Cards](https://github.com/antontanderup/mediocre-hass-media-player-cards) `(v0.30.0)`
 - [Mini Graph Card](https://github.com/kalkih/mini-graph-card) `(v0.13.0)`
 - [Mini Media Player](https://github.com/kalkih/mini-media-player) `(v1.17.0)`
 - [Modern Circular Gauge](https://github.com/selvalt7/modern-circular-gauge) `(v0.15.0)`
 - [More Info Custom](https://github.com/ngocjohn/more-info-custom) `(v1.0.0)`
 - [Multiple Entity Row](https://github.com/benct/lovelace-multiple-entity-row) `(v4.13.1)`
-- [Mushroom](https://github.com/piitaya/lovelace-mushroom) `(v5.4.0)`
+- [Mushroom](https://github.com/piitaya/lovelace-mushroom) `(v5.5.0)`
 - [Point Remote Card](https://github.com/onkeloki/point-remote-card) `(v2.2.1)`
 - [Polr Ytube Media Card](https://github.com/pathofleastresistor/polr-ytube-media-card) `(1.7.0)`
 - [Purifier Card](https://github.com/gorischek/purifier-card) `(v2026.10.6)`
@@ -186,7 +182,7 @@ https://github.com/ngocjohn/hass-config/assets/96962827/acc1a4db-b92e-4ab1-ac9d-
 - [Roscard](https://github.com/yyqclhy/RosCard) `(v1.6.0.1)`
 - [Rpi Monitor Card](https://github.com/ironsheep/lovelace-rpi-monitor-card) `(v1.4.2)`
 - [Sidebar Organizer](https://github.com/ngocjohn/sidebar-organizer) `(v4.2.2)`
-- [Slider Button Card](https://github.com/custom-cards/slider-button-card) `(v1.13.0)`
+- [Slider Button Card](https://github.com/custom-cards/slider-button-card) `(v1.13.1)`
 - [Stack In Card](https://github.com/custom-cards/stack-in-card) `(0.2.0)`
 - [State Switch](https://github.com/thomasloven/lovelace-state-switch) `(1.9.6)`
 - [Streamline Card](https://github.com/brunosabot/streamline-card) `(v0.2.2)`
@@ -200,7 +196,7 @@ https://github.com/ngocjohn/hass-config/assets/96962827/acc1a4db-b92e-4ab1-ac9d-
 - [Weather Card](https://github.com/bramkragten/weather-card) `(v1.5.0)`
 - [Weather Chart Card](https://github.com/mlamberts78/weather-chart-card) `(V2.4.11)`
 - [Weather Forecast Card](https://github.com/troinine/ha-weather-forecast-card) `(v1.1.0)`
-- [Weather Radar Card](https://github.com/jpettitt/weather-radar-card) `(v4.0.0)`
+- [Weather Radar Card](https://github.com/jpettitt/weather-radar-card) `(v4.1.1)`
 - [What Happened Card](https://github.com/jan-tdy/ha-what-happened-card) `(v0.14.0)`
 - [Xiaomi Vacuum Map Card](https://github.com/PiotrMachowski/lovelace-xiaomi-vacuum-map-card) `(v2.4.1)`
 </details>

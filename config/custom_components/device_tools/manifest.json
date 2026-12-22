@@ -1,0 +1,11 @@
+{
+    "domain": "device_tools",
+    "name": "Device Tools",
+    "categories": ["helpers"],
+    "codeowners": ["@EuleMitKeule"],
+    "config_flow": true,
+    "documentation": "https://github.com/eulemitkeule/device-tools",
+    "iot_class": "assumed_state",
+    "issue_tracker": "https://github.com/eulemitkeule/device-tools/issues",
+    "version": "2.1.1"
+}

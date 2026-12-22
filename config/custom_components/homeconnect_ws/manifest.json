@@ -2,12 +2,19 @@
   "domain": "homeconnect_ws",
   "name": "Home Connect Direct",
   "after_dependencies": [
-    "file_upload"
+    "file_upload",
+    "logger"
+  ],
+  "categories": [
+    "appliances_cleaning"
   ],
   "codeowners": [
     "@Asmir1975"
   ],
   "config_flow": true,
+  "connectivity": [
+    "network"
+  ],
   "documentation": "https://github.com/Asmir1975/homeconnect_direct",
   "integration_type": "device",
   "iot_class": "local_push",
@@ -17,9 +24,9 @@
     "homeconnect_websocket"
   ],
   "requirements": [
-    "homeconnect-websocket@git+https://github.com/Asmir1975/homeconnect_websocket.git@ae738d8800bf5e44e0560e9fe7b0e406596f75cd"
+    "homeconnect-websocket@git+https://github.com/Asmir1975/homeconnect_websocket.git@0e74659babafd90987756d1e95583dd8f373a8c4"
   ],
-  "version": "1.13.3",
+  "version": "1.13.4",
   "zeroconf": [
     "_homeconnect._tcp.local."
   ]

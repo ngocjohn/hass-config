@@ -1,16 +1,19 @@
 grid_heading:
   default:
     - heading_title: null
-    - link: null
+    - path: null
+    - path_replace: false
   card:
     type: heading
     heading: '[[heading_title]]'
     heading_style: title
     tap_action:
-      action: none
+      action: navigate
+      navigation_path: '[[path]]'
+      navigation_replace: '[[path_replace]]'
     grid_options:
       columns: full
-    uix:
+    uix: &uix_style
       style: |
         div.container div.content {
           font-size: 1.4vw !important;
@@ -42,3 +45,17 @@ grid_heading:
           --mdc-icon-size: 1em;
           opacity: 0.5 !important;
         }
+grid_heading_url:
+  default:
+    - heading_title: null
+    - path: null
+  card:
+    type: heading
+    heading: '[[heading_title]]'
+    heading_style: title
+    tap_action:
+      action: url
+      url_path: '[[path]]'
+    grid_options:
+      columns: full
+    uix: *uix_style
