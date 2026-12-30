@@ -833,7 +833,7 @@
           - action: '{{ action_office }}'
             title: Office
         title: Choose the homepod
-        message: '{% set current = states.input_select.next_alarm_homepod.state %}
+        message: '{% set current = states(''input_select.next_alarm_homepod'') %}
 
           Current: {{state_attr(current, "friendly_name")}}'
     - wait_for_trigger:
@@ -891,21 +891,23 @@
       minutes: 0
       seconds: 2
   conditions:
-  - condition: state
-    entity_id: media_player.living_room_tv
-    state:
-    - YouTube
-    - TizenTube
-    attribute: app_name
-  - condition: template
-    value_template: '{% set tv_attr = trigger.to_state.attributes %}
+  - condition: and
+    conditions:
+    - condition: state
+      entity_id: media_player.living_room_tv
+      state:
+      - YouTube
+      - TizenTube
+      attribute: app_name
+    - condition: template
+      value_template: '{% set tv_attr = trigger.to_state.attributes %}
 
-      {% set duration_long = tv_attr.media_duration > 20 %}
+        {% set duration_long = tv_attr.media_duration > 20 %}
 
-      {% set has_metadata = tv_attr.media_title|string() is defined and tv_attr.media_artist|string()
-      is defined  %}
+        {% set has_metadata = tv_attr.media_title|string() is defined and tv_attr.media_artist|string()
+        is defined  %}
 
-      {{ duration_long and has_metadata }}'
+        {{ duration_long and has_metadata }}'
   actions:
   - variables:
       active_player: '{{ trigger.to_state.attributes.active_child}}'
@@ -930,12 +932,13 @@
   - trigger: state
     entity_id:
     - sensor.sony_tv_backlight_status
+    - sensor.govee_to_mqtt_version
     to:
     - unavailable
     - unknown
     for:
       hours: 0
-      minutes: 5
+      minutes: 2
       seconds: 0
     from:
   conditions: []
@@ -1117,7 +1120,9 @@
   triggers:
   - trigger: motion.detected
     target:
-      entity_id: binary_sensor.motion_sensor_entrance_occupancy
+      entity_id:
+      - binary_sensor.motion_sensor_entrance_occupancy
+      - binary_sensor.motion_sensor_bedroom_occupancy
       device_id: 403aaf4aa49f91c2cdd5436ce30948e7
     options:
       behavior: first
@@ -1306,7 +1311,7 @@
         seconds: 0
     id: generated-K40o
   - trigger: time
-    at: sensor.sun_next_midnight
+    at: '23:45:00'
     id: turn_off
   conditions: []
   actions:

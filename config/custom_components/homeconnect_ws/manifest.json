@@ -24,9 +24,9 @@
     "homeconnect_websocket"
   ],
   "requirements": [
-    "homeconnect-websocket@git+https://github.com/Asmir1975/homeconnect_websocket.git@0e74659babafd90987756d1e95583dd8f373a8c4"
+    "git+https://github.com/Asmir1975/homeconnect_websocket.git@ae9a821cec49365d2c79b8c34db8244ab8f88684#homeconnect-websocket==1.5.4.5"
   ],
-  "version": "1.13.4",
+  "version": "1.13.5",
   "zeroconf": [
     "_homeconnect._tcp.local."
   ]

@@ -27,7 +27,31 @@ media_player:
       turn_off:
         service: script.atv_sleep
         data: {}
-
+  - platform: universal
+    name: PlayStation 5 local
+    unique_id: playstation_5_local
+    device_class: tv
+    children:
+      - media_player.playstation_5
+    state_template: >
+      {% if is_state('switch.ps5_power', 'on') and is_state('sensor.ps5_activity', 'playing') %}
+        {{states('media_player.playstation_5')}}
+      {% else %}
+        {% if not is_state('sensor.ps5_activity', 'none') %}
+          {{states('sensor.ps5_activity')}}
+        {% else %}
+          {{states('switch.ps5_power')}}
+        {% endif %}
+      {% endif %}
+    commands:
+      turn_off:
+        action: switch.turn_off
+        target:
+          entity_id: switch.ps5_power
+      turn_on:
+        action: switch.turn_on
+        target:
+          entity_id: switch.ps5_power
 template:
   - triggers:
       - trigger: state

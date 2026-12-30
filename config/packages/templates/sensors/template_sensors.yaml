@@ -68,12 +68,7 @@ template:
               {{ states('sensor.zhimi_mb3_8b86_pm25', with_unit = true)}}
             {% endif %}
           heating: >-
-            {% set heaters = [
-              states.climate.bedroom_thermostat,
-              states.climate.office_thermostat,
-              states.climate.kids_room_thermostat,
-              states.climate.living_room_thermostat
-            ] | reject('equalto', none) | list  %}
+            {% set heaters = expand("group.thermostats") | reject('equalto', none) | list  %}
             {% set heateron = heaters | selectattr('attributes.hvac_action', 'eq', 'heating') | list | count %}
             {%- if heateron != 0 -%}
               yes
@@ -81,24 +76,15 @@ template:
               no
             {% endif %}
           purifier: >-
-            {% set purifiers = [
-              states.fan.zhimi_mb3_8b86_air_purifier,
-              states.fan.dyson_ph04,
-              states.fan.office_xiaomi_air_purifier,
-              states.fan.philips_air_purifier ] %}
-            {% set purifier_on = purifiers | selectattr('state','eq','on') | list | count %}
+            {% set purifier_on = expand("fan.all_air_purifiers") | selectattr('state','eq','on') | list | count %}
             {%- if (purifier_on != 0) -%}
               yes
             {% else %}
               no
             {% endif %}
           heating_on: >-
-            {% set heateron = [
-              states.climate.bedroom_thermostat,
-              states.climate.office_thermostat,
-              states.climate.kids_room_thermostat,
-              states.climate.living_room_thermostat ] | reject('equalto', none) | list  %}
-            {{ heateron | selectattr('attributes.hvac_action','eq','heating') | map(attribute='name') | list | replace('Thermostat', '') }}
+            {% set heaters = expand("group.thermostats") | reject('equalto', none) | list  %}
+            {{ heaters | selectattr('attributes.hvac_action','eq','heating') | map(attribute='name') | map('regex_replace','Thermostat', '') | map('trim') | list}}
       # SENSOR - ROOM ACTIVITY
       - unique_id: living_room_active
         name: 'Living-room Active'

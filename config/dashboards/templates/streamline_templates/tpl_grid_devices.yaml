@@ -99,16 +99,16 @@ grid_homepods:
             : 'HomePods';
       ]]]
     # double_tap_action: !include ../../shared/popup/popup_mass.yaml
-    double_tap_action:
-      action: fire-dom-event
-      browser_mod:
-        service: browser_mod.popup
-        data:
-          content:
-            type: iframe
-            aspect_ratio: 100%
-            url: >
-              [[[ return variables.intercom_url_external; ]]]
+    # double_tap_action:
+    #   action: fire-dom-event
+    #   browser_mod:
+    #     service: browser_mod.popup
+    #     data:
+    #       content:
+    #         type: iframe
+    #         aspect_ratio: 100%
+    #         url: >
+    #           [[[ return variables.intercom_url_external; ]]]
     hold_action:
       action: fire-dom-event
       honeycomb_menu:

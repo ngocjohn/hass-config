@@ -13,6 +13,14 @@
     "@tempus2016"
   ],
   "config_flow": true,
+  "connectivity": [
+    "bluetooth",
+    "matter",
+    "mqtt",
+    "network",
+    "zigbee",
+    "zwave"
+  ],
   "dependencies": [
     "http",
     "frontend",
@@ -24,5 +32,5 @@
   "issue_tracker": "https://github.com/tempus2016/z2m-device-tracker/issues",
   "requirements": [],
   "single_config_entry": true,
-  "version": "3.5.1"
+  "version": "4.4.0"
 }
